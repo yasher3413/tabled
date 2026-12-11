@@ -7,7 +7,7 @@ export const contentType = "image/png"
 export const alt = "Recorded vote result card"
 
 export function generateStaticParams() {
-  return allVoteParams()
+  return allVoteParams("one")
 }
 
 export default async function Image({ params }: { params: Promise<{ session: string; number: string }> }) {

@@ -7,7 +7,7 @@ export const contentType = "image/png"
 export const alt = "Bill summary card"
 
 export function generateStaticParams() {
-  return allBillParams()
+  return allBillParams("one")
 }
 
 export default async function Image({ params }: { params: Promise<{ session: string; number: string }> }) {

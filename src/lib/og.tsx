@@ -2,6 +2,7 @@ import { readFile } from "node:fs/promises"
 import path from "node:path"
 import { ImageResponse } from "next/og"
 import { hemicycleLayout } from "./hemicycle"
+import { CDN_DAY } from "./rss"
 
 export const OG_SIZE = { width: 1200, height: 630 }
 
@@ -72,7 +73,8 @@ export async function ogImage(input: OgCard) {
         </div>
       </div>
     ),
-    { ...OG_SIZE, fonts: await fonts() },
+    // Most cards render on demand; the CDN keeps each for a day so link previews do not re-render it.
+    { ...OG_SIZE, fonts: await fonts(), headers: { "Cache-Control": CDN_DAY } },
   )
 }
 

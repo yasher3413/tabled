@@ -5,7 +5,7 @@ import { VoteEmbed } from "@/views/vote-embed"
 export const metadata: Metadata = { title: "Tabled", robots: { index: false } }
 
 export function generateStaticParams() {
-  return allVoteParams()
+  return allVoteParams("one")
 }
 
 export default async function Page({ params }: { params: Promise<{ session: string; number: string }> }) {

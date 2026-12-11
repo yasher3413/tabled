@@ -3,7 +3,7 @@ import { allMemberParams } from "@/lib/queries"
 import { rssResponse } from "@/lib/rss"
 
 export function generateStaticParams() {
-  return allMemberParams()
+  return allMemberParams("one")
 }
 
 export async function GET(_req: Request, { params }: { params: Promise<{ slug: string }> }) {

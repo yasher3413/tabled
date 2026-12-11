@@ -2,7 +2,7 @@ import { allBillParams } from "@/lib/queries"
 import { BillView, billMetadata, type BillParams } from "@/views/bill"
 
 export function generateStaticParams(): BillParams[] {
-  return allBillParams()
+  return allBillParams("current")
 }
 
 export async function generateMetadata({ params }: { params: Promise<BillParams> }) {

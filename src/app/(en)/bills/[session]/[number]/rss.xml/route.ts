@@ -3,7 +3,7 @@ import { allBillParams } from "@/lib/queries"
 import { rssResponse } from "@/lib/rss"
 
 export function generateStaticParams() {
-  return allBillParams()
+  return allBillParams("one")
 }
 
 export async function GET(_req: Request, { params }: { params: Promise<{ session: string; number: string }> }) {

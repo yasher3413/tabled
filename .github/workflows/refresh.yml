@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "30 9 * * *" # 05:30 Eastern, after Parliament's overnight publications
   workflow_dispatch:
+    inputs:
+      force_deploy:
+        description: Deploy even if the data has not changed
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -55,15 +60,47 @@ jobs:
             echo "No summary changes."
           fi
 
-      # A push already starts a Vercel build, so the hook only covers days with no new summaries. The build
-      # re-ingests Parliament's data, so this keeps votes and bill stages fresh either way.
+      # Each deploy re-uploads ~12k prerendered pages (deployment storage) and empties the CDN cache, so every
+      # page and social image is read from ISR storage again (ISR reads, Fast Origin Transfer). Only deploy when
+      # the data the site renders actually changed; during recesses most days have nothing new.
+      - name: Fingerprint the data
+        id: data
+        run: echo "hash=$(pnpm -s tsx scripts/data-fingerprint.ts)" >> "$GITHUB_OUTPUT"
+
+      - name: Check whether this data is already deployed
+        id: deployed
+        uses: actions/cache/restore@v4
+        with:
+          path: .deployed-data
+          key: deployed-data-${{ steps.data.outputs.hash }}
+          lookup-only: true
+
+      # A push already starts a Vercel build, so the hook only covers days with new data but no new summaries.
+      # The build re-ingests Parliament's data, so this keeps votes and bill stages fresh.
       - name: Trigger a deploy
-        if: steps.commit.outputs.pushed != 'true'
+        id: deploy
+        if: steps.commit.outputs.pushed != 'true' && (steps.deployed.outputs.cache-hit != 'true' || inputs.force_deploy)
         env:
           VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
         run: |
           if [ -n "$VERCEL_DEPLOY_HOOK" ]; then
             curl -fsS -X POST "$VERCEL_DEPLOY_HOOK" > /dev/null && echo "Deploy triggered."
+            echo "triggered=true" >> "$GITHUB_OUTPUT"
           else
             echo "VERCEL_DEPLOY_HOOK not set; skipping deploy."
           fi
+
+      - name: Skip the deploy
+        if: steps.commit.outputs.pushed != 'true' && steps.deploy.outcome == 'skipped'
+        run: echo "Data unchanged since the last deploy; not deploying."
+
+      - name: Remember the deployed data
+        if: (steps.commit.outputs.pushed == 'true' || steps.deploy.outputs.triggered == 'true') && steps.deployed.outputs.cache-hit != 'true'
+        run: echo "${{ steps.data.outputs.hash }}" > .deployed-data
+
+      - name: Save the deployed-data marker
+        if: (steps.commit.outputs.pushed == 'true' || steps.deploy.outputs.triggered == 'true') && steps.deployed.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: .deployed-data
+          key: deployed-data-${{ steps.data.outputs.hash }}

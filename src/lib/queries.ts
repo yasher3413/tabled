@@ -192,12 +192,31 @@ export function getBill(sessionId: string, number: string): BillDetail | null {
   }
 }
 
-export function allBillParams() {
-  return getDb()
+/**
+ * Which records a route prerenders at build time. Everything else renders on its first visit and is then cached
+ * (ISR), so it still works, but it is not uploaded with every deploy. Prerendering every record in both languages
+ * made each deploy ~12k files, which used up Vercel's deployment storage and ISR quotas.
+ * - "all": every record (only for small, much-used routes)
+ * - "current": the current session, which is what most visitors open
+ * - "one": a single record, the minimum Cache Components needs to validate the route
+ */
+export type PrerenderScope = "all" | "current" | "one"
+
+function scoped<T extends { session: string }>(rows: T[], scope: PrerenderScope): T[] {
+  if (scope === "all") return rows
+  const current = getCurrentSession()?.id
+  const inSession = rows.filter((r) => r.session === current)
+  const picked = inSession.length > 0 ? inSession : rows
+  return scope === "one" ? picked.slice(-1) : picked
+}
+
+export function allBillParams(scope: PrerenderScope = "all") {
+  const rows = getDb()
     .select({ sessionId: t.bills.sessionId, number: t.bills.number })
     .from(t.bills)
     .all()
     .map((b) => ({ session: b.sessionId, number: b.number }))
+  return scoped(rows, scope)
 }
 
 /** Bills with a stage completed or entered on/after `since`. */
@@ -278,12 +297,13 @@ export function getVote(sessionId: string, number: number) {
   return { vote, partyStats, ballots }
 }
 
-export function allVoteParams() {
-  return getDb()
+export function allVoteParams(scope: PrerenderScope = "all") {
+  const rows = getDb()
     .select({ sessionId: t.votes.sessionId, number: t.votes.number })
     .from(t.votes)
     .all()
     .map((v) => ({ session: v.sessionId, number: String(v.number) }))
+  return scoped(rows, scope)
 }
 
 // ---------- Members ----------
@@ -387,12 +407,13 @@ export function getMember(slug: string) {
   return { member, detail, stats, statsBySession, sessions, sponsored, ballots }
 }
 
-export function allMemberParams() {
-  return getDb()
+export function allMemberParams(scope: "all" | "one" = "all") {
+  const rows = getDb()
     .select({ id: t.members.id })
     .from(t.members)
     .all()
     .map((m) => ({ slug: m.id }))
+  return scope === "one" ? rows.slice(0, 1) : rows
 }
 
 export function memberByRidingName(normalizedName: string) {

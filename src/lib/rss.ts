@@ -52,6 +52,10 @@ ${items}
 `
 }
 
+/** Cache at the CDN for a day, then serve stale for up to a week while it refreshes. */
+export const CDN_DAY = "public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800"
+
 export function rssResponse(xml: string): Response {
-  return new Response(xml, { headers: { "Content-Type": "application/rss+xml; charset=utf-8" } })
+  // Most feeds render on demand, so let the CDN keep each one for a day instead of re-running the function.
+  return new Response(xml, { headers: { "Content-Type": "application/rss+xml; charset=utf-8", "Cache-Control": CDN_DAY } })
 }

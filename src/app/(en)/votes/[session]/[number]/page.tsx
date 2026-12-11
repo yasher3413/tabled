@@ -2,7 +2,7 @@ import { allVoteParams } from "@/lib/queries"
 import { VoteView, voteMetadata, type VoteParams } from "@/views/vote"
 
 export function generateStaticParams(): VoteParams[] {
-  return allVoteParams()
+  return allVoteParams("current")
 }
 
 export async function generateMetadata({ params }: { params: Promise<VoteParams> }) {

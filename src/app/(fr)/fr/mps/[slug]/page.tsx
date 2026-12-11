@@ -2,7 +2,7 @@ import { allMemberParams } from "@/lib/queries"
 import { MpView, mpMetadata, type MpParams } from "@/views/mp"
 
 export function generateStaticParams(): MpParams[] {
-  return allMemberParams()
+  return allMemberParams("one")
 }
 
 export async function generateMetadata({ params }: { params: Promise<MpParams> }) {

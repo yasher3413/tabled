@@ -7,7 +7,7 @@ export const contentType = "image/png"
 export const alt = "MP profile card"
 
 export function generateStaticParams() {
-  return allMemberParams()
+  return allMemberParams("one")
 }
 
 export default async function Image({ params }: { params: Promise<{ slug: string }> }) {

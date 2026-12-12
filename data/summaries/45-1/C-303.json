@@ -1,0 +1,29 @@
+{
+  "billId": "45-1/C-303",
+  "sourceHash": "7dcd0919274390b5e3c020bd64c141e0",
+  "model": "gpt-5.4-mini",
+  "generatedAt": "2026-12-12T02:44:57.796Z",
+  "sourceBasis": "full_text",
+  "sourceUrl": "https://www.parl.ca/DocumentViewer/en/14434099",
+  "summary": {
+    "tldr": "Allows provincially licensed security guards to be authorized to carry firearms while providing security at places of worship and educational institutions.",
+    "what_it_does": [
+      "Creates a new rule in the Firearms Act that lets a person licensed or otherwise authorised under provincial law as a security guard be issued an authorization to carry firearms.",
+      "Limits that authorization to security guard services provided at a place of worship.",
+      "Extends that authorization to security services at public or private educational institutions, including schools, daycare centres, colleges and universities."
+    ],
+    "who_it_affects": [
+      "Licensed security guards",
+      "Places of worship",
+      "Schools and daycare centres",
+      "Colleges and universities"
+    ],
+    "background": "It adds a new section 20.1 to the Firearms Act.",
+    "source_basis": "full_text",
+    "coverage_note": null,
+    "topics": [
+      "crime-justice",
+      "education"
+    ]
+  }
+}

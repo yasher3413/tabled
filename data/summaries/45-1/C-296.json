@@ -1,0 +1,34 @@
+{
+  "billId": "45-1/C-296",
+  "sourceHash": "4d9c8f1dcc17a7c21f3e5a99fe0451d9",
+  "model": "gpt-5.4-mini",
+  "generatedAt": "2026-12-12T02:45:09.973Z",
+  "sourceBasis": "full_text",
+  "sourceUrl": "https://www.parl.ca/DocumentViewer/en/14347661",
+  "summary": {
+    "tldr": "Creates a federal framework to apply a non-regression rule to environmental laws, regulations, bills and some projects.",
+    "what_it_does": [
+      "Requires the Environment Minister to create a non-regression analysis for environmental laws, regulations and policies, and to give federal departments and agencies directions, tools and training to use it.",
+      "Requires federal departments and agencies to report every year on how they used the analysis and on any recommended improvements.",
+      "Requires the minister to table a statement for every government bill, saying its possible effects on environmental protection and whether it matches the principle.",
+      "Reviews proposed regulations under listed enabling Acts, and lets Parliament block a regulation before it takes effect if either House adopts a disapproval motion.",
+      "Requires an annual report on government measures, a review by the Commissioner of the Environment and Sustainable Development, and public tabling of the Commissioner’s findings.",
+      "Changes the Interpretation Act so federal laws and regulations must be read in line with the non-regression principle, and adds a condition to the Building Canada Act for related projects."
+    ],
+    "who_it_affects": [
+      "Federal departments and agencies",
+      "Environment Minister",
+      "Ministers introducing bills",
+      "Parliament",
+      "Commissioner of the Environment and Sustainable Development",
+      "Building Canada project proponents"
+    ],
+    "background": "The bill defines the principle of non-regression as a rule that environmental protection laws and regulations should not go backwards, and should keep improving in light of current scientific and technical knowledge.",
+    "source_basis": "full_text",
+    "coverage_note": null,
+    "topics": [
+      "environment-climate",
+      "government-operations"
+    ]
+  }
+}

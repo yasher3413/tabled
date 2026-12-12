@@ -1,0 +1,24 @@
+{
+  "billId": "45-1/C-298",
+  "sourceHash": "2d0a62ffb1ff73a51d08cc2bf1ad049a",
+  "model": "gpt-5.4-mini",
+  "generatedAt": "2026-12-12T02:45:03.140Z",
+  "sourceBasis": "full_text",
+  "sourceUrl": "https://www.parl.ca/DocumentViewer/en/14376974",
+  "summary": {
+    "tldr": "Designates June as Scoliosis Awareness Month and June 26 as Canadian Scoliosis Screening Day across Canada.",
+    "what_it_does": [
+      "Designates the month of June each year as “Scoliosis Awareness Month” throughout Canada.",
+      "Designates June 26 each year as “Canadian Scoliosis Screening Day” throughout Canada."
+    ],
+    "who_it_affects": [
+      "Canadians"
+    ],
+    "background": "The bill creates two annual observances in Canada, one for the month of June and one for June 26.",
+    "source_basis": "full_text",
+    "coverage_note": null,
+    "topics": [
+      "commemoration"
+    ]
+  }
+}

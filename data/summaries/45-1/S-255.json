@@ -1,0 +1,30 @@
+{
+  "billId": "45-1/S-255",
+  "sourceHash": "439ffb771774c9cab597ac6487dc62c0",
+  "model": "gpt-5.4-mini",
+  "generatedAt": "2026-12-12T02:45:00.193Z",
+  "sourceBasis": "full_text",
+  "sourceUrl": "https://www.parl.ca/DocumentViewer/en/14404129",
+  "summary": {
+    "tldr": "Adds service dogs to the rehabilitation services that can be provided to veterans under the Veterans Well-being Act.",
+    "what_it_does": [
+      "Adds service dogs to the rehabilitation services available under the Veterans Well-being Act.",
+      "Requires the minister, when building a rehabilitation plan, to assess whether a veteran’s medical or psycho-social needs require a service dog.",
+      "Allows the minister, after consulting the provinces, to make regulations on service dog health, breeding, identification gear, training, testing, certification, financing and related matters.",
+      "Defines a service dog as one individually trained by a service dog training organisation to help a person with physical, psychological or social adjustment needs."
+    ],
+    "who_it_affects": [
+      "Veterans",
+      "Veterans Affairs Canada",
+      "Service dog training organisations",
+      "Provinces"
+    ],
+    "background": "The bill amends the Veterans Well-being Act by adding a new section on service dogs as part of rehabilitation services.",
+    "source_basis": "full_text",
+    "coverage_note": null,
+    "topics": [
+      "seniors-veterans",
+      "health"
+    ]
+  }
+}

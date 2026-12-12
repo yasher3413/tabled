@@ -1,0 +1,31 @@
+{
+  "billId": "45-1/C-301",
+  "sourceHash": "5fc915b9a5a55d2ebacc2338d8816bd0",
+  "model": "gpt-5.4-mini",
+  "generatedAt": "2026-12-12T02:44:58.810Z",
+  "sourceBasis": "full_text",
+  "sourceUrl": "https://www.parl.ca/DocumentViewer/en/14424574",
+  "summary": {
+    "tldr": "Requires federal contracts for underground water and sewer pipes to consider trenchless technology, and lets cabinet make related rules.",
+    "what_it_does": [
+      "Requires every federal contract for underground potable water and sewer pipes to make trenchless technology a factor in the contract.",
+      "Requires decision-makers to weigh cost, disruption, environmental impacts, worker and public safety, service interruption, and expected service life.",
+      "Allows the Governor in Council to make regulations for these contracts, including rules for funding agreements, defining trenchless technology, requiring its use in some cases, and public reporting."
+    ],
+    "who_it_affects": [
+      "Federal departments",
+      "Contractors on water and sewer projects",
+      "Crown corporations",
+      "Municipal infrastructure projects",
+      "Water and sewer utilities"
+    ],
+    "background": "The bill amends the Financial Administration Act. It adds new rules for contracts covered by section 40 and new regulation-making power under section 42.",
+    "source_basis": "full_text",
+    "coverage_note": null,
+    "topics": [
+      "government-operations",
+      "environment-climate",
+      "transport-infrastructure"
+    ]
+  }
+}

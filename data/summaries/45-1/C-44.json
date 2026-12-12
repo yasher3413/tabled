@@ -1,0 +1,31 @@
+{
+  "billId": "45-1/C-44",
+  "sourceHash": "6253bb1d6f82286057404a51e0ceb53d",
+  "model": "gpt-5.4-mini",
+  "generatedAt": "2026-12-12T02:44:49.571Z",
+  "sourceBasis": "full_text",
+  "sourceUrl": "https://www.parl.ca/DocumentViewer/en/14429593",
+  "summary": {
+    "tldr": "Authorizes up to $22.1 billion in federal spending for 2026-27 and sets rules for when the money can be charged and paid.",
+    "what_it_does": [
+      "Authorizes up to $22,128,874,998 from the Consolidated Revenue Fund for federal public administration spending in 2026-27.",
+      "Limits each amount to the purposes, terms and conditions set out in the item listed in Schedules 1 and 2.",
+      "Deems the appropriation transfers in the Estimates to have been authorized on April 1, 2026.",
+      "Allows certain accounting adjustments for Schedule 1 and Schedule 2 items after year-end, before the Public Accounts are tabled in Parliament.",
+      "Allows Schedule 2 amounts to be paid until March 31, 2028, with payments charged in time order, and lets unused balances lapse after the next fiscal year."
+    ],
+    "who_it_affects": [
+      "Federal departments and agencies",
+      "Federal public administration",
+      "Government finance officials",
+      "Treasury Board"
+    ],
+    "background": "The bill covers the amounts listed in Supplementary Estimates (B) for the 2026-27 fiscal year. It is an appropriation act, which authorizes spending from the federal Consolidated Revenue Fund.",
+    "source_basis": "full_text",
+    "coverage_note": null,
+    "topics": [
+      "budget-taxes",
+      "government-operations"
+    ]
+  }
+}

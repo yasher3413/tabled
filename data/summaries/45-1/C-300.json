@@ -1,0 +1,27 @@
+{
+  "billId": "45-1/C-300",
+  "sourceHash": "fae132dd3fe9cf1ab3a875cc44508c57",
+  "model": "gpt-5.4-mini",
+  "generatedAt": "2026-12-12T02:45:00.976Z",
+  "sourceBasis": "full_text",
+  "sourceUrl": "https://www.parl.ca/DocumentViewer/en/14405363",
+  "summary": {
+    "tldr": "Requires the minister to set up a one-stop service for reporting a death and sharing relevant information with partner entities.",
+    "what_it_does": [
+      "Creates a one-stop service to let a death be reported to the Minister of Employment and Social Development.",
+      "Allows relevant information to be sent to partner entities after a death is reported.",
+      "Aims to reduce the administrative burden linked to reporting a death."
+    ],
+    "who_it_affects": [
+      "People reporting a death",
+      "Families and estates",
+      "Partner entities"
+    ],
+    "background": "It amends subsection 5.1(1) of the Department of Employment and Social Development Act.",
+    "source_basis": "full_text",
+    "coverage_note": null,
+    "topics": [
+      "government-operations"
+    ]
+  }
+}

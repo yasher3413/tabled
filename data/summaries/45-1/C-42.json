@@ -1,0 +1,30 @@
+{
+  "billId": "45-1/C-42",
+  "sourceHash": "df055d4e2988c3e571523c2e39a48fd1",
+  "model": "gpt-5.4-mini",
+  "generatedAt": "2026-12-12T02:44:55.290Z",
+  "sourceBasis": "full_text",
+  "sourceUrl": "https://www.parl.ca/DocumentViewer/en/14345247",
+  "summary": {
+    "tldr": "Raises the Canada Groceries and Essentials Benefit for 2026 to 2027 and repeals the non-Canadian homebuying ban on January 1, 2029.",
+    "what_it_does": [
+      "Raises the maximum annual Canada Groceries and Essentials Benefit amounts by 50% for the 2026 to 2027 benefit year.",
+      "Sets January 2027 as the month for the extra benefit payment and gives shared-custody parents a separate calculation rule.",
+      "Changes tax administration rules so the deemed payment can be assessed, redetermined and counted in related tax calculations.",
+      "Repeals the Prohibition on the Purchase of Residential Property by Non-Canadians Act and its regulations on January 1, 2029, and removes related provisions from the Budget Implementation Act, 2022, No. 1."
+    ],
+    "who_it_affects": [
+      "Eligible individuals",
+      "Shared-custody parents",
+      "Non-Canadians buying residential property",
+      "Taxpayers"
+    ],
+    "background": "Part 1 changes the Income Tax Act to adjust the Canada Groceries and Essentials Benefit. Part 2 sets a repeal date for the Prohibition on the Purchase of Residential Property by Non-Canadians Act and related rules.",
+    "source_basis": "full_text",
+    "coverage_note": null,
+    "topics": [
+      "budget-taxes",
+      "housing"
+    ]
+  }
+}

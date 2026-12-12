@@ -1,0 +1,35 @@
+{
+  "billId": "45-1/S-254",
+  "sourceHash": "d6a8c1818de5fc1a9758dcdb28bdf698",
+  "model": "gpt-5.4-mini",
+  "generatedAt": "2026-12-12T02:45:03.642Z",
+  "sourceBasis": "full_text",
+  "sourceUrl": "https://www.parl.ca/DocumentViewer/en/14398862",
+  "summary": {
+    "tldr": "Changes Criminal Code rules on HIV non-disclosure, pregnancy and breastfeeding, publication bans, sentencing, and expungement of some past convictions.",
+    "what_it_does": [
+      "Makes it clear that a person does not commit an offence only because they are pregnant, continue a pregnancy, decline HIV treatment during pregnancy or delivery, or breastfeed while living with HIV.",
+      "Stops judges and courts from treating HIV status or non-disclosure as part of the offence unless the activity created a significant possibility of transmission, or actual transmission, and was done with intent to transmit.",
+      "Says some acts do not create a significant possibility of transmission, including biting, spitting, certain sexual contact without penetration, and vaginal or anal intercourse with a practical protective measure or with a suppressed or low viral load.",
+      "Adds that exposing someone to a significant possibility of HIV transmission, or actually transmitting HIV, is not bodily harm for Criminal Code purposes.",
+      "Requires a publication ban, unless the accused asks otherwise, when an offence is alleged to involve HIV status, and limits sentencing decisions from relying on HIV status unless transmission or intended transmission is shown.",
+      "Adds certain past convictions to the expungement schedule if they could not have been obtained on the facts once these new rules were in force."
+    ],
+    "who_it_affects": [
+      "People living with HIV",
+      "Accused people in criminal cases",
+      "Complainants in sexual activity cases",
+      "Courts and judges",
+      "People with past convictions",
+      "People seeking expungement"
+    ],
+    "background": "The bill amends the Criminal Code and the Expungement of Historically Unjust Convictions Act. It adds new rules on when HIV status can and cannot be used in criminal cases.",
+    "source_basis": "full_text",
+    "coverage_note": null,
+    "topics": [
+      "crime-justice",
+      "rights-equality",
+      "health"
+    ]
+  }
+}
